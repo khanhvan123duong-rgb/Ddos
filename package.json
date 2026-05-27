@@ -1,0 +1,17 @@
+{
+  "name": "js2o3-telegram-bot",
+  "version": "1.0.0",
+  "description": "JS2O3 HTTP/2 Rapid Reset Telegram Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "hpack": "^1.0.0",
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
